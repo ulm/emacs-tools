@@ -1,3 +1,9 @@
+2026-12-30  Ulrich Müller  <ulm@gentoo.org>
+
+	* 10emacs-common-gentoo.el: Rearrange INFOPATH so that the
+	running Emacs's Info directory precedes other /usr/share entries.
+	Moved from Emacs site-init file to here.
+
 2026-01-22  Ulrich Müller  <ulm@gentoo.org>
 
 	* Version 1.14 released.
